@@ -1,0 +1,84 @@
+{
+  "title": "aibiodeals 2026 AI Drug Discovery Deals",
+  "subtitle": "Sourced 2026 AI drug discovery funding rounds and pharma partnerships",
+  "description": "aibiodeals is a free tracker of 2026 AI drug discovery funding rounds and pharma partnerships, with every deal linked to its source and upfront payments kept separate from milestones. The live tracker is updated daily at https://aibiodeals.com. This snapshot contains 117 deals: 73 funding rounds and 44 partnerships. Last updated 29 December 2026. Licensed under CC BY 4.0; credit aibiodeals.com (https://aibiodeals.com).\n\nEvery row is checked against its primary source, and each row links to that source. Empty amount fields mean no numeric value is recorded, not zero. See amount_label and notes for undisclosed, approximate, or non-USD amounts.\n\nHow to cite: aibiodeals (2026). aibiodeals 2026: AI drug discovery funding and partnerships [Data set]. Last updated 2026-12-29. https://aibiodeals.com\n",
+  "id": "YOUR_KAGGLE_OWNER_SLUG/aibiodeals-2026-ai-drug-discovery",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "healthcare",
+    "finance",
+    "artificial intelligence",
+    "business"
+  ],
+  "expectedUpdateFrequency": "not specified",
+  "userSpecifiedSources": "aibiodeals ([aibiodeals.com](https://aibiodeals.com)), compiled from company announcements, partner announcements, and regulatory filings.",
+  "resources": [
+    {
+      "path": "aibiodeals-2026.csv",
+      "description": "One row per 2026 AI drug discovery funding round or pharma partnership.",
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "description": "AI drug discovery company raising funding or signing the partnership.",
+            "type": "string"
+          },
+          {
+            "name": "date",
+            "description": "Announcement date as YYYY-MM-DD, or YYYY-MM when only the month is recorded.",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "description": "Funding round or partnership type. Values starting with Partnership are partnerships; all other values are funding rounds.",
+            "type": "string"
+          },
+          {
+            "name": "amount_usd",
+            "description": "Headline amount in US dollars: funding raised, or the total headline value of a partnership. Empty when no single numeric USD headline value is recorded.",
+            "type": "integer"
+          },
+          {
+            "name": "upfront",
+            "description": "Disclosed upfront payment in US dollars, kept separate from milestones. Empty when no numeric USD upfront amount is recorded; upfront terms in other currencies may appear in notes or amount_label.",
+            "type": "integer"
+          },
+          {
+            "name": "milestones",
+            "description": "Milestone terms as recorded. A plain number is in US dollars; other entries preserve qualifiers, currencies, per-program terms, or combined figures. Check the text and notes before adding values.",
+            "type": "string"
+          },
+          {
+            "name": "investors_or_partner",
+            "description": "Investors or partners, separated by semicolons. Parentheses may indicate a lead investor. Empty when no parties are recorded.",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "description": "URL of the announcement, filing, or other source for the deal.",
+            "type": "string"
+          },
+          {
+            "name": "amount_label",
+            "description": "Descriptive label used when no single numeric USD headline amount is recorded, preserving the source's wording or indicating undisclosed or unverified terms.",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "description": "Context on deal terms, original currencies, discrepancies between sources, and verification limitations.",
+            "type": "string"
+          },
+          {
+            "name": "longevity",
+            "description": "true when the source describes targeting aging or age-related disease. false or empty means the deal is not flagged as longevity-related on aibiodeals.com.",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

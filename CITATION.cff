@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "aibiodeals 2026: AI drug discovery funding and partnerships"
+authors:
+  - name: aibiodeals
+    website: "https://aibiodeals.com"
+abstract: "aibiodeals is a free tracker of 2026 AI drug discovery funding rounds and pharma partnerships, with every deal linked to its source and upfront payments kept separate from milestones. The live tracker is updated daily at https://aibiodeals.com."
+license: CC-BY-4.0
+url: "https://aibiodeals.com"
+repository-code: "https://github.com/gpvansat/aibiodeals-dataset"
+date-released: "2026-12-29"
+keywords:
+  - aibiodeals
+  - AI drug discovery
+  - biotechnology
+  - pharmaceutical partnerships
+  - venture funding
