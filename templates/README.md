@@ -2,6 +2,8 @@
 
 aibiodeals is a free tracker of 2026 AI drug discovery funding rounds and pharma partnerships, with every deal linked to its primary source. It records upfront payments separately from milestones and headline values. The live tracker is updated daily at [aibiodeals.com](https://aibiodeals.com).
 
+**Contents:** [Files](#files) · [Column dictionary](#column-dictionary) · [Method](#method) · [Usage](#usage) · [How to cite](#how-to-cite) · [License](#license)
+
 **Canonical source:** [aibiodeals.com](https://aibiodeals.com)  
 **Last updated:** @@date@@  
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with attribution to [aibiodeals.com](https://aibiodeals.com).

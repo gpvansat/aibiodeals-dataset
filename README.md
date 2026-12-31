@@ -2,6 +2,8 @@
 
 aibiodeals is a free tracker of 2026 AI drug discovery funding rounds and pharma partnerships, with every deal linked to its primary source. It records upfront payments separately from milestones and headline values. The live tracker is updated daily at [aibiodeals.com](https://aibiodeals.com).
 
+**Contents:** [Files](#files) · [Column dictionary](#column-dictionary) · [Method](#method) · [Usage](#usage) · [How to cite](#how-to-cite) · [License](#license)
+
 **Canonical source:** [aibiodeals.com](https://aibiodeals.com)  
 **Last updated:** 29 December 2026  
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with attribution to [aibiodeals.com](https://aibiodeals.com).
@@ -99,7 +101,7 @@ for deal in deals:
 
 ## Updating this snapshot
 
-Run `scripts/sync.sh` to copy the latest CSV and regenerate the JSON, documentation, citation, and upload bundles. The script defaults to /workspace/biodeals/deals.csv and also accepts a source CSV path as its first argument. It requires only Python 3 and its standard library. It changes local files only; review the diff, then commit and push separately.
+Run `scripts/sync.sh` to copy the latest CSV and regenerate the JSON, documentation, citation, and upload bundles. Pass the source CSV path as its first argument, or set the `AIBIODEALS_SOURCE` environment variable. It requires only Python 3 and its standard library. It changes local files only; review the diff, then commit and push separately.
 
 ## How to cite
 

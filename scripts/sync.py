@@ -140,8 +140,8 @@ def main():
     readme = render(template, dict(values, base="",
         usage=("## Updating this snapshot\n\n"
                "Run @@UNUSED@@scripts/sync.sh@@UNUSED@@ to copy the latest CSV and regenerate the JSON, "
-               "documentation, citation, and upload bundles. The script defaults to "
-               "/workspace/biodeals/deals.csv and also accepts a source CSV path as its first argument. "
+               "documentation, citation, and upload bundles. Pass the source CSV path as its first argument, "
+               "or set the @@UNUSED@@AIBIODEALS_SOURCE@@UNUSED@@ environment variable. "
                "It requires only Python 3 and its standard library. It changes local files only; "
                "review the diff, then commit and push separately.").replace("@@UNUSED@@", chr(96)),
         license_path="LICENSE", citation_path="CITATION.cff"))
